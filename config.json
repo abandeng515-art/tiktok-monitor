@@ -1,0 +1,21 @@
+{
+  "api_key": "kMpZLc1O2g6NoCvIPqeF3CfpGQyFBZpYw0fyn2yGfe2zgArgPSGhKB22Nw==",
+
+  "download_dir": "/Users/zufengdong/TikTok监控",
+
+  "accounts": [
+    "@cherylljim.89",
+    "@gavinwood661",
+    "@perryjee2",
+    "@driptee.lab"
+  ],
+
+  "play_count_tiers": {
+    "tier_high": 1000000,
+    "tier_mid": 100000
+  },
+
+  "check_interval_hours": 4,
+
+  "videos_per_check": 30
+}

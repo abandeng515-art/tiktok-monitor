@@ -1,0 +1,11 @@
+# 运行环境
+.venv/
+
+# 下载记录数据库
+downloaded.db
+
+# macOS
+.DS_Store
+
+# Claude Code
+.claude/
