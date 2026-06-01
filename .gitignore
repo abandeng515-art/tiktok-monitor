@@ -3,6 +3,10 @@
 
 # 下载记录数据库
 downloaded.db
+downloaded_v2.db
+
+# 配置文件（含API Key，不上传）
+config.json
 
 # macOS
 .DS_Store

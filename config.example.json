@@ -1,0 +1,31 @@
+{
+  "api_key": "在这里填入你的 TikHub API Key",
+
+  "download_dir": "/Users/你的用户名/TikTok监控",
+
+  "check_interval_hours": 4,
+  "videos_per_check": 30,
+
+  "accounts": {
+    "republican": ["@账号1", "@账号2"],
+    "fdt": ["@账号3"],
+    "democrat": ["@账号4"],
+    "humor": ["@账号5", "@账号6"]
+  },
+
+  "seo_keywords": ["funny shirt", "humor shirt", "shirt"],
+  "seo_min_play_count": 50000,
+
+  "play_count_tiers": {
+    "tier_high": 100000,
+    "tier_mid": 50000,
+    "tier_low_min": 2000,
+    "tier_low_engagement_min_rate": 0.01
+  },
+
+  "risk_detection": {
+    "check_instagram": true,
+    "output_excel": true,
+    "output_csv": true
+  }
+}
